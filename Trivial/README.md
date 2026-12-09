@@ -1,5 +1,12 @@
 ![Trivial Cover Inside the Trivial Lab](Illustrations/CoPilotCoverInsideTheLab.png)
 
+Here are two longer ChatGPT versions of the article; it has it's own conceptual system which is inspired on mine and follows the same order:
+- [Low Math Trivia](Trivia-ChatGPT-LowMath.md)
+- [Medium Math Trivia](Trivia-ChatGPT.md)
+
+Here is the original text at the root, and Trivia is for this one:
+- [LaegnaAIBasics](../../../)
+
 <br>
 
 ---

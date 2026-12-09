@@ -110,7 +110,7 @@ $$
 A velocity field assigns a vector to each position:
 
 $$
-\mathbf{v}(\mathbf{x})=\begin{bmatrix}v_x(\mathbf{x})\\v_y(\mathbf{x})\\v_z(\mathbf{x})\end{bmatrix}
+\mathbf{v}(\mathbf{x})=\begin{bmatrix}v_x(\mathbf{x})\\\\v_y(\mathbf{x})\\\\v_z(\mathbf{x})\end{bmatrix}
 $$
 
 A tensor field assigns a tensor to each position.

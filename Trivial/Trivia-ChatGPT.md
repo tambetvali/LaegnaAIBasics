@@ -920,19 +920,19 @@ $$
 A softmax function converts these scores into normalized weights.
 
 $$
-A=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)
+A=\mathrm{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)
 $$
 
 Finally, these weights are applied to the values.
 
 $$
-\operatorname{Attention}(Q,K,V)=AV
+\mathrm{Attention}(Q,K,V)=AV
 $$
 
 Combining the expressions gives the standard scaled dot-product attention equation:
 
 $$
-\boxed{\operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V}
+\boxed{\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V}
 $$
 
 This is the central attention operation.
@@ -944,7 +944,7 @@ The attention matrix describes how strongly each position attends to every other
 For a sequence of four tokens, the attention matrix has four rows and four columns.
 
 $$
-A=\begin{bmatrix}a_{11}&a_{12}&a_{13}&a_{14}\\a_{21}&a_{22}&a_{23}&a_{24}\\a_{31}&a_{32}&a_{33}&a_{34}\\a_{41}&a_{42}&a_{43}&a_{44}\end{bmatrix}
+A=\begin{bmatrix}a_{11}&a_{12}&a_{13}&a_{14}\cr a_{21}&a_{22}&a_{23}&a_{24}\cr a_{31}&a_{32}&a_{33}&a_{34}\cr a_{41}&a_{42}&a_{43}&a_{44}\end{bmatrix}
 $$
 
 Each row describes the attention distribution for one token.
@@ -986,13 +986,13 @@ Multi-head attention uses several attention heads in parallel.
 Each head can learn a different type of relationship.
 
 $$
-\operatorname{head}_i=\operatorname{Attention}(Q_i,K_i,V_i)
+\mathrm{head}_i=\mathrm{Attention}(Q_i,K_i,V_i)
 $$
 
 The outputs are concatenated and projected into a final representation.
 
 $$
-\operatorname{MultiHead}(Q,K,V)=\operatorname{Concat}(\operatorname{head}_1,\ldots,\operatorname{head}_h)W_O
+\mathrm{MultiHead}(Q,K,V)=\mathrm{Concat}(\mathrm{head}_1,\ldots,\mathrm{head}_h)W_O
 $$
 
 This allows the network to represent several relationship patterns simultaneously.

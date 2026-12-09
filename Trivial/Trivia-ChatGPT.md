@@ -826,13 +826,13 @@ It is not simply a small fractional movement of the model's function. It is an o
 A simplified conceptual notation is:
 
 $$
-\operatorname{Answer}=\operatorname{Model}(\operatorname{Question})
+\mathrm{Answer}=\mathrm{Model}(\mathrm{Question})
 $$
 
 A more complete model includes context and generation settings:
 
 $$
-\operatorname{Answer}=\operatorname{Generate}(\operatorname{Model},\operatorname{Context},\operatorname{Question})
+\mathrm{Answer}=\mathrm{Generate}(\mathrm{Model},\mathrm{Context},\mathrm{Question})
 $$
 
 This is a conceptual representation, not the exact internal computation.

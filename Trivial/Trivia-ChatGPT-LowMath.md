@@ -889,8 +889,8 @@ These are different representations of the same sound.
 
 <figure>
   <img
-    src="VERIFIED_IMAGE_URL"
-    alt="A signal represented through time and frequency"
+    src="https://upload.wikimedia.org/wikipedia/commons/6/61/FFT-Time-Frequency-View.png"
+    alt="A signal represented in both time and frequency domains"
   />
   <figcaption>
     Time-based and frequency-based representations reveal different aspects of a signal.

@@ -21,6 +21,10 @@ There are numerous repositories around, which I do not want to advertise in Sili
   </a>
 </p>
 
+# End of Laegna AI Trivia - the essential view to this article, your 1-minute explanation correlating to order of five elements on picture which you can already learn.
+
+---
+
 ![CauseReasonGateway_0](Rooted/Images1/CauseReasonGateway_0.png)
 
 <p align="center">

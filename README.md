@@ -1,3 +1,26 @@
+# Laegna AI Trivia
+
+*Notice I wanted to post this news just maybe an hour before the actual content is ready, just because I like this order of function of development and community.*
+
+There are numerous repositories around, which I do not want to advertise in Silicon Valley nor such here, since this is an engineering culture without certain irrelevance outside our production; let's assume the wider public wants to produce:
+
+<p align="center">
+  <a href="Trivial"
+     style="
+       display:inline-block;
+       padding:12px 22px;
+       background:#2d7ff9;
+       color:white;
+       border-radius:8px;
+       text-decoration:none;
+       font-size:16px;
+       font-weight:600;
+       box-shadow:0 2px 6px rgba(0,0,0,0.15);
+     ">
+    💦 Long-relevance minimal factor; axiomatic or conjecturic.
+  </a>
+</p>
+
 ![CauseReasonGateway_0](Rooted/Images1/CauseReasonGateway_0.png)
 
 <p align="center">

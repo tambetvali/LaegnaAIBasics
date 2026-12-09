@@ -474,7 +474,7 @@ A neural network learns these values by adjusting them during training.
 Suppose an input has three values:
 
 $$
-\mathbf{x}=\begin{bmatrix}x_1\\x_2\\x_3\end{bmatrix}
+\mathbf{x}=\begin{bmatrix}x_1\cr x_2\cr x_3\end{bmatrix}
 $$
 
 And the output has two values.
@@ -482,7 +482,7 @@ And the output has two values.
 The transformation can use a matrix with two rows and three columns:
 
 $$
-W=\begin{bmatrix}w_{11}&w_{12}&w_{13}\\w_{21}&w_{22}&w_{23}\end{bmatrix}
+W=\begin{bmatrix}w_{11}&w_{12}&w_{13}\cr w_{21}&w_{22}&w_{23}\end{bmatrix}
 $$
 
 The result is a two-dimensional output vector.
@@ -508,7 +508,7 @@ Activation functions introduce non-linearity.
 One of the simplest is ReLU:
 
 $$
-\operatorname{ReLU}(x)=\max(0,x)
+\mathrm{ReLU}(x)=\max(0,x)
 $$
 
 It returns zero for negative values and leaves positive values unchanged.
@@ -526,7 +526,7 @@ For example:
 A neural layer can therefore be written as:
 
 $$
-\mathbf{h}=\operatorname{ReLU}(W\mathbf{x}+\mathbf{b})
+\mathbf{h}=\mathrm{ReLU}(W\mathbf{x}+\mathbf{b})
 $$
 
 The activation function changes the representation after the linear transformation.
@@ -548,7 +548,7 @@ $$
 **GELU**
 
 $$
-\operatorname{GELU}(x)=x\Phi(x)
+\mathrm{GELU}(x)=x\Phi(x)
 $$
 
 Here, `Φ` is the cumulative distribution function of the standard normal distribution.

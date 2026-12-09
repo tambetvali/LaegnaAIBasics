@@ -1,7 +1,7 @@
 # AI in Simple Mathematical Models
 ## From Visual Geometry and Fields to Neural Networks, CNNs, GPT and Attention
 
-![Trivial Cover Inside the Trivial Lab](Illustrations/CoPilotCoverInsideTheLab.png)
+![Trivial Cover Inside the Trivial Lab](Illustrations/CoverLowMath.png)
 
 ---
 

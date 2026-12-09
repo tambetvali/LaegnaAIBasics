@@ -86,8 +86,13 @@ We can represent a direction in a two-dimensional space using two numbers:
 This describes an arrow that moves three units horizontally and two units vertically.
 
 <figure>
-  ![A vector shown as an arrow on a coordinate grid](https://upload.wikimedia.org/wikipedia/commons/8/8e/Vector_components.svg)
-  <figcaption>A vector can be understood as a directed movement through a coordinate space.</figcaption>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/8/87/Vector_components.svg"
+    alt="A vector shown as an arrow on a coordinate grid"
+  />
+  <figcaption>
+    A vector can be understood as a directed movement through a coordinate space.
+  </figcaption>
 </figure>
 
 A vector is not necessarily a physical arrow. It can represent a position, a movement, a collection of measurements, or a description of something.
@@ -174,7 +179,7 @@ You can:
 
 A matrix can describe many such transformations.
 
-![Geometric transformation of a square on a coordinate grid](https://upload.wikimedia.org/wikipedia/commons/2/2c/Matrix_multiplication_diagram_2.svg)
+![Geometric transformation of a square on a coordinate grid](https://upload.wikimedia.org/wikipedia/commons/e/eb/Matrix_multiplication_diagram_2.svg)
 
 This gives us a useful interpretation:
 
@@ -883,8 +888,13 @@ A spectrogram shows how those frequencies change over time.
 These are different representations of the same sound.
 
 <figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Time_frequency_representation_of_a_signal.png" alt="A signal represented through time and frequency" />
-  <figcaption>Time-based and frequency-based representations reveal different aspects of a signal.</figcaption>
+  <img
+    src="VERIFIED_IMAGE_URL"
+    alt="A signal represented through time and frequency"
+  />
+  <figcaption>
+    Time-based and frequency-based representations reveal different aspects of a signal.
+  </figcaption>
 </figure>
 
 This is a good example of why different mathematical spaces matter.

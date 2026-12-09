@@ -2,6 +2,8 @@
 
 *Notice I wanted to post this news just maybe an hour before the actual content is ready, just because I like this order of function of development and community.*
 
+![Trivial Cover](Trivial/Illustrations/GeminiCoverAITrivia.jpeg)
+
 There are numerous repositories around, which I do not want to advertise in Silicon Valley nor such here, since this is an engineering culture without certain irrelevance outside our production; let's assume the wider public wants to produce:
 
 <p align="center">

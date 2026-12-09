@@ -1,6 +1,10 @@
 # AI in Simple Mathematical Models
 ## From Scalars and Spaces to Neural Networks, CNNs, GPT and Attention
 
+![Trivial Cover Inside the Trivial Lab](Illustrations/CoverMedMath.png)
+
+---
+
 Artificial intelligence can look complicated because its mathematics is often presented through many layers of notation. But the basic operations are surprisingly approachable.
 
 A neural network takes numerical information, transforms it through a sequence of functions, compares its output with a desired result, and adjusts its internal parameters. More advanced architectures introduce spatial structure, memory, recurrence, attention, and increasingly sophisticated ways of representing information.

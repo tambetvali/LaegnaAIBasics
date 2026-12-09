@@ -1,13 +1,15 @@
 ![Trivial Cover Inside the Trivial Lab](Illustrations/CoPilotCoverInsideTheLab.png)
 
-Here are two longer ChatGPT versions of the article; it has it's own conceptual system which is inspired on mine and follows the same order:
-- [Low Math Trivia](Trivia-ChatGPT-LowMath.md)
-- [Medium Math Trivia](Trivia-ChatGPT.md)
+---
 
-Here is the original text at the root, and Trivia is for this one:
-- [LaegnaAIBasics](../../../)
+#### Here are two longer ChatGPT versions of the article; it has it's own conceptual system which is inspired on mine and follows the same order:
+- ##### [Low Math Trivia](Trivia-ChatGPT-LowMath.md)
+- ##### [Medium Math Trivia](Trivia-ChatGPT.md)
 
-<br>
+#### Here is the original text at the root, and Trivia is for this one:
+- ##### [LaegnaAIBasics](../../../)
+
+Trivia itself follows — it maps your journey to the AI internals and tries to reach the ideals which already activate mathematical intuition, the understanding of symmetries, logic and evolution of such math concept.
 
 ---
 

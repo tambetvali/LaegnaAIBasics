@@ -1124,7 +1124,7 @@ A variational autoencoder (VAE) learns a probability distribution over latent re
 Instead of encoding an input into one fixed vector, it learns parameters of a distribution.
 
 $$
-q_\phi(\mathbf{z}\mid\mathbf{x})=\mathcal{N}(\boldsymbol{\mu},\operatorname{diag}(\boldsymbol{\sigma}^2))
+\mathbf{h}_v^{(l+1)}=\mathrm{Update}\left(\mathbf{h}_v^{(l)},\mathrm{Aggregate}\left(\{\mathbf{h}_u^{(l)}:u\in\mathcal{N}(v)\}\right)\right)
 $$
 
 A latent vector can then be sampled from that distribution.
@@ -1188,7 +1188,7 @@ A graph contains:
 A simplified message-passing operation is:
 
 $$
-\mathbf{h}_v^{(l+1)}=\operatorname{Update}\left(\mathbf{h}_v^{(l)},\operatorname{Aggregate}\left(\{\mathbf{h}_u^{(l)}:u\in\mathcal{N}(v)\}\right)\right)
+\mathbf{h}_v^{(l+1)}=\mathrm{Update}\left(\mathbf{h}_v^{(l)},\mathrm{Aggregate}\left(\{\mathbf{h}_u^{(l)}:u\in\mathcal{N}(v)\}\right)\right)
 $$
 
 Each node updates its representation using information from neighboring nodes.
@@ -1410,7 +1410,7 @@ These relationships explain why exponential and logarithmic representations appe
 For example, the softmax function converts a vector of scores into normalized positive values.
 
 $$
-\operatorname{softmax}(z_i)=\frac{e^{z_i}}{\sum_j e^{z_j}}
+\mathrm{softmax}(z_i)=\frac{e^{z_i}}{\sum_j e^{z_j}}
 $$
 
 The outputs sum to one and can be interpreted as a probability distribution.

@@ -52,6 +52,8 @@ There are numerous repositories around, which I do not want to advertise in Sili
 
 ---
 
+<a id="main-content"></a>
+
 ![CauseReasonGateway_0](Rooted/Images1/LaegnaAIBasics.png)
 
 # AI theory with some of my Laegna mathematical ideas
